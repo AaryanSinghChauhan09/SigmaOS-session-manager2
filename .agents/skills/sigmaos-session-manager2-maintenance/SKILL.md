@@ -1,6 +1,6 @@
 ---
 name: sigmaos-session-manager2-maintenance
-description: Maintain SigmaOS-session-manager2 (system): Session save/restore
+description: "Maintain SigmaOS-session-manager2 (system): Session save/restore"
 ---
 
 # SigmaOS-session-manager2 Maintenance & Parity Skill
