@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 use sigmaos_session_manager2::*;
 use std::path::PathBuf;
 use std::process::Command;
