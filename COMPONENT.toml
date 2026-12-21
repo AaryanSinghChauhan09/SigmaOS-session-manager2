@@ -8,3 +8,6 @@ tier = 2
 canonical = "SigmaOS-session-manager"
 consolidated_into = "SigmaOS-session-manager"
 status = "alias"
+
+[maturity]
+status = "implemented"
