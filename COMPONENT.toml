@@ -9,5 +9,9 @@ canonical = "SigmaOS-session-manager"
 consolidated_into = "SigmaOS-session-manager"
 status = "alias"
 
+[contract]
+provides = ["sigmaos-session-manager2"]
+depends_on = []
+
 [maturity]
 status = "implemented"
