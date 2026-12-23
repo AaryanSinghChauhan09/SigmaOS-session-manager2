@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-session-manager2` code, tests, manife
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-session-manager2" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
