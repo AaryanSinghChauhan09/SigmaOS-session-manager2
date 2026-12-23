@@ -14,4 +14,4 @@ provides = ["sigmaos-session-manager2"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
