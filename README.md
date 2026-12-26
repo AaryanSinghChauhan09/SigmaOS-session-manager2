@@ -1,7 +1,7 @@
 # SigmaOS-session-manager2
 
 - **Description:** Session save/restore
-- **Language:** Rust · **Maturity:** Implemented
+- **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~209 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `sigmaos-session-manager2`
@@ -9,6 +9,10 @@
 ## Status
 
 **alias**
+
+## Test evidence
+
+GitHub Actions CI workflow present (.github/workflows)
 
 ## Quick start
 
