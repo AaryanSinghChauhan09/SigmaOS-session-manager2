@@ -1,6 +1,7 @@
 ## SigmaOS-session-manager2
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-session-manager2 — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-session-manager2 — Regression Matrix
 - [session-manager2_Wiki](session-manager2_Wiki.md) — SigmaOS-session-manager2 Component Wiki
 - [SIGMAOS-SESSION-MANAGER2_Wiki](SIGMAOS-SESSION-MANAGER2_Wiki.md) — SigmaOS-SigmaOS-session-manager2 Component Wiki
